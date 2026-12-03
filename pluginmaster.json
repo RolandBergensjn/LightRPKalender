@@ -47,9 +47,9 @@
       "msq"
     ],
     "RepoUrl": "https://github.com/RolandBergensjn/gleaner",
-    "IconUrl": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.91/Gleaner-Beta-Icon.png",
-    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.91/Gleaner-Beta-0.1.91.zip",
-    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.91/Gleaner-Beta-0.1.91.zip",
+    "IconUrl": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-Icon.png",
+    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.91/Gleaner-Beta-0.1.91.zip",
+    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.91/Gleaner-Beta-0.1.91.zip",
     "IsHide": false,
     "IsTestingExclusive": false
   }
