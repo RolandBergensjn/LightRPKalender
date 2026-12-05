@@ -33,12 +33,12 @@
     "Author": "Glamour-Sammlung",
     "Name": "Gleaner (Ultimate) – Beta",
     "InternalName": "GlamourSammlung",
-    "AssemblyVersion": "0.1.91.0",
+    "AssemblyVersion": "0.1.92.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Beta 0.1.91. Collections, duties, and character progress.",
-    "Description": "Track collectibles, duty clears, jobs, main scenario quests, relics, FATEs, and Custom Deliveries. Includes a Home dashboard and an Online Store shopping list. Open with /gleaner. Available in English and German. A separately installed Collections plugin can supply additional source and reward data.",
-    "Changelog": "Seit Beta 0.1.73: Neues Home-Dashboard mit Empfehlungen, Wochenzielen, Wunschlieferungen und Shop-Einkaufsliste. Neue Reiter für Reliktwaffen und FATEs. Dazu kommen Feldeinsatz-Fortschritt, eine MSQ-Gesamtübersicht für gespeicherte Charaktere und anpassbare Reiter. Öffnen mit /gleaner.",
+    "Punchline": "Beta 0.1.92. Collections, duties, and character progress.",
+    "Description": "Track collectibles, daily and weekly activities, jobs, main scenario quests, relics, FATEs, and in-game logs. Includes a Home dashboard and an Online Store shopping list. Open with /gleaner. Available in English and German. A separately installed Collections plugin can supply additional source and reward data.",
+    "Changelog": "Seit Beta 0.1.91: Home mit Tages- und Wochenzielen, Stammesvölkern, Währungen, PvP-Serie, Wohnlotterie und Reittiergeschwindigkeit. Neu sind Logs, Chocobo, Seite an Seite, Reliktwerkzeuge und die LPDU-Übersicht. Im Shop werden vorhandene Orchestrion-Pakete korrekt ausgeblendet und die zurückgekehrten FANTASIAN-Artikel erkannt.",
     "Tags": [
       "beta",
       "glamour",
@@ -48,8 +48,8 @@
     ],
     "RepoUrl": "https://github.com/RolandBergensjn/gleaner",
     "IconUrl": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-Icon.png",
-    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.91/Gleaner-Beta-0.1.91.zip",
-    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.91/Gleaner-Beta-0.1.91.zip",
+    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.92/Gleaner-Beta-0.1.92.zip",
+    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.92/Gleaner-Beta-0.1.92.zip",
     "IsHide": false,
     "IsTestingExclusive": false
   }
