@@ -33,12 +33,12 @@
     "Author": "Glamour-Sammlung",
     "Name": "Gleaner (Ultimate) – Beta",
     "InternalName": "GlamourSammlung",
-    "AssemblyVersion": "0.1.93.0",
+    "AssemblyVersion": "0.1.94.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
-    "Punchline": "Beta 0.1.93. Collections, duties, and character progress.",
+    "Punchline": "Beta 0.1.94 · Condensed? Makes Sense!",
     "Description": "Track collectibles, duties, daily and weekly activities, seasonal events, and Free Company voyages. Preview outfits with Glamourer. Open with /gleaner. Available in English and German. Glamourer and Collections are optional. An installed copy of Collections supplies additional source and reward data.",
-    "Changelog": "Neu seit Beta 0.1.92 sind das Mogpendium mit animierter Steinanzeige, saisonale Events, FG-Luftschiffe und Tauchboote sowie die Übersicht für Tiefe Gewölbe. Home bietet auskoppelbare Karten und Alarme. Über Glamourer kannst du ganze Sets anprobieren und Einzelteile verschiedener Sets kombinieren. Die Dungeon-Vorschau zeigt auf Wunsch nur fehlende Belohnungen.",
+    "Changelog": "- Kompaktere Home-Karten und anpassbare Farben\n- Sightseeing-Helfer mit ARR-Alarm, Kartenpins und Emotes\n- Neue Routen- und Ausrüstungstipps für U-Boote und Luftschiffe\n- Triple Triad und Notenrollen nach Bezugsquelle sortiert\n- Verbesserte Alarme, optionale Dungeon-Hinweise und korrigierte Minimog-Erfassung",
     "Tags": [
       "beta",
       "glamour",
@@ -48,8 +48,8 @@
     ],
     "RepoUrl": "https://github.com/RolandBergensjn/gleaner",
     "IconUrl": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-Icon.png",
-    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.93/Gleaner-Beta-0.1.93.zip",
-    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.93/Gleaner-Beta-0.1.93.zip",
+    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.94/Gleaner-Beta-0.1.94.zip",
+    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/Gleaner-Beta-0.1.94/Gleaner-Beta-0.1.94.zip",
     "IsHide": false,
     "IsTestingExclusive": false
   }
